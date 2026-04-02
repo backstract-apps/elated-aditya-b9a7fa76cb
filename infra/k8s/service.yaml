@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elated-aditya-b9a7fa76cb-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: elated-aditya-b9a7fa76cb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
